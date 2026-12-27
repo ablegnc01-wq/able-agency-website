@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Able Agency | รับจัดงานวิ่ง ว่ายน้ำโอเพนวอเตอร์ อีเวนต์กีฬา กีฬาครอบครัว</title>
+<meta name="description" content="Able Agency รับจัดงานวิ่ง งานว่ายน้ำโอเพนวอเตอร์ อีเวนต์กีฬา และกีฬาสำหรับครอบครัว | Running, open water swimming, family sports event organizer in Thailand.">
+<meta name="keywords" content="รับจัดงานวิ่ง, งานว่ายน้ำโอเพนวอเตอร์, อีเวนต์กีฬา, กีฬาสำหรับครอบครัว, sports event organizer Thailand, open water swimming, family sports">
+<!-- เมื่อมีโดเมนแล้ว: เปลี่ยน og:image / twitter:image เป็น URL เต็ม และเพิ่ม canonical, og:url -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Able Agency | รับจัดงานวิ่ง ว่ายน้ำโอเพนวอเตอร์ อีเวนต์กีฬา กีฬาครอบครัว">
+<meta property="og:description" content="ผู้เชี่ยวชาญด้านการจัดอีเวนต์กีฬาครบวงจร ทั้งงานวิ่ง งานว่ายน้ำโอเพนวอเตอร์ และกีฬาสำหรับครอบครัว | Full-service sports event organizer in Thailand">
+<meta property="og:image" content="images/hero-banner.jpg">
+<meta name="twitter:image" content="images/hero-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0A0A0A',panel:'#121212',red:'#E60023'},fontFamily:{sans:['"Plus Jakarta Sans"','"Noto Sans Thai"','sans-serif']}}}}</script>
+<style type="text/tailwindcss">
+.wrap{@apply max-w-7xl mx-auto px-5}
+.pill{@apply inline-block rounded-full px-5 py-2.5 text-sm font-semibold transition hover:opacity-80}
+.glass{@apply rounded-3xl border border-white/15 bg-white/10 backdrop-blur-md p-5}
+.tile{@apply relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#5a0010] to-ink min-h-[280px] flex flex-col justify-between p-5}
+.tile img{@apply absolute inset-0 w-full h-full object-cover}
+.tile .shade{@apply absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent}
+.tag{@apply relative self-start rounded-full bg-white text-black text-xs font-semibold px-3 py-1}
+section{@apply scroll-mt-24}
+</style>
+</head>
+<body class="bg-ink text-neutral-200 font-sans antialiased">
+
+<!-- 1) NAVBAR -->
+<header class="fixed top-3 inset-x-3 z-50">
+ <nav class="max-w-7xl mx-auto rounded-3xl bg-black/70 backdrop-blur border border-white/10 px-4 py-3">
+  <div class="flex items-center justify-between gap-3">
+   <!-- รูปจริง: images/logo.png -->
+   <a href="#top" class="font-extrabold text-white"><img src="images/logo.png" alt="Able Agency" class="h-8" onerror="this.outerHTML='ABLE AGENCY'"></a>
+   <div class="hidden lg:flex gap-7 text-sm"><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#events">Events 2027</a><a href="#contact">Contact</a></div>
+   <div class="hidden md:flex gap-2"><a href="#contact" class="pill bg-white text-black">ติดต่อเรา</a><a href="#contact" class="pill bg-white text-black">ขอใบเสนอราคา</a></div>
+   <button id="burger" class="lg:hidden px-3 py-1 text-2xl" aria-label="เมนู" aria-expanded="false">☰</button>
+  </div>
+  <div id="menu" class="hidden lg:!hidden flex-col gap-4 pt-4 pb-2">
+   <a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#events">Events 2027</a><a href="#contact">Contact / ติดต่อเรา</a>
+   <a href="#contact" class="pill bg-white text-black text-center">ขอใบเสนอราคา</a>
+  </div>
+ </nav>
+</header>
+
+<!-- 2) HERO : รูปจริง images/hero-banner.jpg -->
+<section id="top" class="min-h-screen flex flex-col justify-end pt-28 pb-8 bg-cover bg-center" style="background-image:linear-gradient(rgba(0,0,0,.5),rgba(10,10,10,.85)),url('images/hero-banner.jpg')">
+ <div class="wrap w-full">
+  <h1 class="font-extrabold uppercase text-white leading-[.9] tracking-tight text-[17vw] xl:text-[13rem]">
+   <span class="block">Able</span>
+   <span class="flex items-center justify-end gap-[2vw]"><svg viewBox="0 0 40 40" class="w-[.7em] h-[.7em] fill-red shrink-0" aria-hidden="true"><path d="M12 0h10L10 40H0zM30 0h10L28 40H18z"/></svg>Agency</span>
+  </h1>
+  <div class="mt-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+   <p class="text-lg max-w-md">ผู้เชี่ยวชาญด้านการจัดอีเวนต์กีฬาครบวงจร ทั้งงานวิ่ง งานว่ายน้ำโอเพนวอเตอร์ และกีฬาสำหรับครอบครัว</p>
+   <div class="flex flex-wrap gap-3"><a href="#contact" class="pill bg-white text-black">Start Project →</a><a href="#events" class="pill border border-white/60">View Events</a></div>
+  </div>
+  <div class="grid sm:grid-cols-3 gap-3 mt-8">
+   <div class="glass"><b class="block text-3xl text-white">42 Events</b>งานที่จัดในปี 2026</div>
+   <div class="glass"><b class="block text-3xl text-white">200,000 Athletes</b>จำนวนนักกีฬารวม</div>
+   <div class="glass"><b class="block text-3xl text-white">40+ Brands</b>แบรนด์และสปอนเซอร์ที่ร่วมงาน</div>
+  </div>
+ </div>
+</section>
+
+<!-- 3) TRUST -->
+<section id="services" class="bg-panel py-20">
+ <div class="wrap">
+  <div class="flex justify-between text-xs text-neutral-400 border-b border-white/10 pb-3 mb-10"><span>/TRACK RECORD &amp; IMPACT</span><span>ABLE AGENCY THAILAND</span></div>
+  <div class="grid lg:grid-cols-2 gap-8">
+   <h2 class="text-4xl md:text-6xl font-extrabold text-white">TRUSTED BY<br><span class="text-red">→</span> TEAMS AT SCALE</h2>
+   <div class="text-lg leading-relaxed">
+    <p>เราเชี่ยวชาญการจัดงานวิ่ง งานว่ายน้ำโอเพนวอเตอร์ กีฬาสำหรับครอบครัว และ Brand Activation ระดับประเทศ ดูแลครบตั้งแต่วางแผน ระบบรับสมัคร จนถึงบริหารหน้างาน</p>
+    <ul class="grid grid-cols-2 gap-3 mt-6 text-base text-white">
+     <li class="border-l-2 border-red pl-3">งานวิ่ง</li><li class="border-l-2 border-red pl-3">ว่ายน้ำโอเพนวอเตอร์</li><li class="border-l-2 border-red pl-3">กีฬาสำหรับครอบครัว</li><li class="border-l-2 border-red pl-3">Brand Activation</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 4) PORTFOLIO : เปลี่ยนชื่อรูปให้ตรงไฟล์จริงใน images/ -->
+<section id="portfolio" class="wrap py-20">
+ <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8">Portfolio</h2>
+ <div class="grid md:grid-cols-12 md:auto-rows-[320px] gap-4">
+  <article class="tile md:col-span-7 md:row-span-2"><img src="images/portfolio-swim.jpg" alt="งานว่ายน้ำโอเพนวอเตอร์" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="tag">Open Water Swimming</span><div class="relative"><h3 class="text-2xl font-extrabold text-white">OCEANMAN &amp; SWIMATHON 2027</h3><p>OCEANMAN กระบี่และพังงา กับ SWIMATHON 2027</p></div></article>
+  <article class="tile md:col-span-5"><img src="images/portfolio-running.jpg" alt="งานวิ่ง" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="tag">Running Events</span><div class="relative"><h3 class="text-2xl font-extrabold text-white">Born to Run</h3><p>Born to Run และวิ่งสร้างเมือง</p></div></article>
+  <article class="tile md:col-span-5"><img src="images/portfolio-youth.jpg" alt="กีฬาเด็กและเยาวชน" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="tag">Youth &amp; Family Sports</span><div class="relative"><h3 class="text-2xl font-extrabold text-white">GENRACE 2027</h3><p>Functional Challenge สำหรับเยาวชน</p></div></article>
+  <article class="tile md:col-span-12"><img src="images/portfolio-brand.jpg" alt="Brand Activation" loading="lazy" onerror="this.remove()"><div class="shade"></div><span class="tag">Brand Activation</span><div class="relative"><h3 class="text-2xl font-extrabold text-white">ASICS House Bangkok</h3><p>กิจกรรมแบรนด์และเวิร์กช็อป</p></div></article>
+ </div>
+</section>
+
+<!-- 5) EVENTS (ข้อมูลจาก Google Sheets) -->
+<section id="events" class="bg-panel py-20">
+ <div class="wrap">
+  <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">Upcoming Events 2027</h2>
+  <div id="filters" class="flex flex-wrap gap-2 mb-8"></div>
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 6) CONTACT -->
+<footer id="contact" class="border-t border-white/10 py-16">
+ <div class="wrap grid md:grid-cols-3 gap-8">
+  <div><h2 class="text-2xl font-extrabold text-white">Able Agency Co., Ltd. (Head Office)</h2><p>บริษัท เอเบิล เอเจนซี่ จำกัด (สำนักงานใหญ่)</p><p class="mt-3 text-sm text-neutral-400">ผู้เชี่ยวชาญด้านการจัดอีเวนต์กีฬาครบวงจร ทั้งงานวิ่ง งานว่ายน้ำโอเพนวอเตอร์ และกีฬาสำหรับครอบครัว</p></div>
+  <address class="not-italic space-y-2">
+   <p>Tax ID: 0105567249003</p>
+   <p>Tel: <a class="underline" href="tel:0875184666">087-518-4666</a></p>
+   <p>Email: <a class="underline" href="mailto:ablegnc@gmail.com">ablegnc@gmail.com</a></p>
+  </address>
+  <div><a href="https://www.facebook.com/share/1AeWsWzuQM/?mibextid=wwXIfr" target="_blank" rel="noopener" class="pill bg-red text-white">Facebook Page ↗</a></div>
+ </div>
+ <p class="wrap mt-10 pt-6 border-t border-white/10 text-sm text-neutral-500">© 2027 Able Agency Co., Ltd. All rights reserved.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script>
+const CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vRwSt3uxV1gpOJVTbdQwyKBedUgBaZbcMNNPvYmmz1oWcf8KY9xTZFnCK0MqzgFo4M4r8299EF95tZC/pub?gid=0&single=true&output=csv';
+const $=id=>document.getElementById(id);
+
+// เมนูมือถือ
+const toggle=open=>{$('menu').classList.toggle('hidden',!open);$('menu').classList.toggle('flex',open);$('burger').setAttribute('aria-expanded',open)};
+$('burger').onclick=()=>toggle($('menu').classList.contains('hidden'));
+$('menu').onclick=e=>{if(e.target.tagName==='A')toggle(false)};
+
+let events=[],active='ทั้งหมด';
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+
+function card(e){
+ const open=e.Status==='เปิดรับสมัคร';
+ const url=/^https?:\/\//i.test(e.RegisterURL)?e.RegisterURL:'';
+ const img=e.ImageFile?`<img src="images/${encodeURIComponent(e.ImageFile)}" alt="${esc(e.EventName)}" loading="lazy" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">`:'';
+ const btn=url?`<a href="${esc(url)}" target="_blank" rel="noopener" class="pill bg-red text-white text-center">สมัครเลย ↗</a>`
+  :'<button disabled class="rounded-full px-5 py-2.5 text-sm bg-neutral-800 text-neutral-500 cursor-not-allowed">เร็วๆ นี้</button>';
+ return `<article class="flex flex-col rounded-3xl overflow-hidden bg-[#161616] border border-neutral-800">
+ <div class="relative aspect-video bg-gradient-to-br from-red to-black">${img}<span class="absolute top-3 left-3 rounded-full px-3 py-1 text-xs font-semibold border ${open?'bg-red border-red text-white':'bg-neutral-800 border-white text-white'}">${esc(e.Status)}</span></div>
+ <div class="p-5 flex flex-col gap-2 flex-1"><p class="text-xs text-neutral-400">${esc(e.Category)}</p><h3 class="text-lg font-semibold text-white">${esc(e.EventName)}</h3><p class="text-sm">📅 ${esc(e.Date)}<br>📍 ${esc(e.Location)}</p><div class="mt-auto pt-3 flex flex-col">${btn}</div></div></article>`;
+}
+
+function render(){
+ const list=events.filter(e=>active==='ทั้งหมด'||e.Category===active);
+ $('grid').innerHTML=list.length?list.map(card).join(''):'<p class="col-span-full">ยังไม่มีกิจกรรมในหมวดนี้</p>';
+ $('filters').innerHTML=['ทั้งหมด','Swimming','Running','Youth Sports','Water Sports'].map(c=>`<button data-c="${c}" aria-pressed="${c===active}" class="pill border ${c===active?'bg-red border-red text-white':'border-neutral-700'}">${c}</button>`).join('');
+}
+$('filters').onclick=e=>{const b=e.target.closest('button');if(b){active=b.dataset.c;render()}};
+
+function fail(){
+ $('grid').innerHTML='<div class="col-span-full rounded-3xl border border-red p-6"><p>โหลดข้อมูลกิจกรรมไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง</p><button onclick="load()" class="pill bg-red text-white mt-4">ลองใหม่</button></div>';
+}
+
+function load(){
+ $('grid').innerHTML='<div class="h-80 rounded-3xl bg-neutral-800 animate-pulse"></div>'.repeat(3);
+ if(!window.Papa)return fail();
+ Papa.parse(CSV,{download:true,header:true,skipEmptyLines:true,
+  transformHeader:h=>h.trim(),transform:v=>v.trim(),
+  complete:r=>{if(!r.meta.fields.includes('EventName'))return fail();events=r.data.filter(e=>e.EventName);render()},
+  error:fail});
+}
+load();
+</script>
+</body>
+</html>
